@@ -1,0 +1,5 @@
+train: C:/Users/daebo/OneDrive/Desktop/Capstone2/datasets/metal_nut/images/train
+val:   C:/Users/daebo/OneDrive/Desktop/Capstone2/datasets/metal_nut/images/val
+
+nc: 4
+names: ['bent','color','flip','scratch']
